@@ -1,0 +1,222 @@
+[
+  {
+    "destination": "Bangalore",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 2,
+    "booking_type": "hotel",
+    "from_city": null,
+    "candidate_name": "Omkar",
+    "timestamp": "2025-08-28T15:07:32.658600"
+  },
+  {
+    "destination": "Bangalore",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 2,
+    "booking_type": "train",
+    "from_city": "Mumbai",
+    "candidate_name": "Omkar",
+    "timestamp": "2025-08-28T15:08:24.129592"
+  },
+  {
+    "destination": "Bangalore",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 2,
+    "booking_type": "train",
+    "from_city": "Mumbai",
+    "candidate_name": "Omkar",
+    "timestamp": "2025-08-28T15:08:36.904655"
+  },
+  {
+    "destination": "Bangalore",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 3,
+    "booking_type": "train",
+    "from_city": "Pune",
+    "candidate_name": "Omkar",
+    "timestamp": "2025-08-28T15:08:54.467865"
+  },
+  {
+    "destination": "Bangalore",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 3,
+    "booking_type": "flight",
+    "from_city": "Pune",
+    "candidate_name": "Omkar",
+    "timestamp": "2025-08-28T15:09:14.735835"
+  },
+  {
+    "destination": "Bangalore",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 3,
+    "booking_type": "flight",
+    "from_city": "Pune",
+    "candidate_name": "Omkar",
+    "timestamp": "2025-08-28T15:09:18.790137"
+  },
+  {
+    "destination": "Bangalore",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 3,
+    "booking_type": "train",
+    "from_city": "Pune",
+    "candidate_name": "Omkar",
+    "timestamp": "2025-08-28T15:09:25.717297"
+  },
+  {
+    "timestamp": "2025-08-28T15:28:48.946144",
+    "candidate_name": "Omkar",
+    "destination": "Bangalore",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 2,
+    "booking_type": "hotel",
+    "from_city": null
+  },
+  {
+    "timestamp": "2025-08-28T15:29:04.550292",
+    "candidate_name": "Omkar",
+    "destination": "Bangalore",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 2,
+    "booking_type": "train",
+    "from_city": "Mumbai"
+  },
+  {
+    "timestamp": "2025-08-28T15:29:08.958527",
+    "candidate_name": "Omkar",
+    "destination": "Bangalore",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 2,
+    "booking_type": "train",
+    "from_city": "Mumbai"
+  },
+  {
+    "timestamp": "2025-08-28T15:29:20.771341",
+    "candidate_name": "Omkar",
+    "destination": "Bangalore",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 2,
+    "booking_type": "train",
+    "from_city": "Pune"
+  },
+  {
+    "timestamp": "2025-08-28T15:29:31.051263",
+    "candidate_name": "Omkar",
+    "destination": "Mumbai",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 2,
+    "booking_type": "train",
+    "from_city": "Pune"
+  },
+  {
+    "timestamp": "2025-08-28T15:29:37.123442",
+    "candidate_name": "Omkar",
+    "destination": "Mumbai",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 3,
+    "booking_type": "train",
+    "from_city": "Pune"
+  },
+  {
+    "timestamp": "2025-08-28T15:30:09.869955",
+    "candidate_name": "Omkar",
+    "destination": "Indore",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 3,
+    "booking_type": "train",
+    "from_city": "Nagpur"
+  },
+  {
+    "timestamp": "2025-08-28T15:30:22.925011",
+    "candidate_name": "Omkar",
+    "destination": "Indore",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 3,
+    "booking_type": "flight",
+    "from_city": "Nagpur"
+  },
+  {
+    "timestamp": "2025-08-28T15:30:43.049704",
+    "candidate_name": "Omkar",
+    "destination": "Mumbai",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 3,
+    "booking_type": "flight",
+    "from_city": "Delhi"
+  },
+  {
+    "timestamp": "2025-08-28T15:51:59.009525",
+    "candidate_name": "John",
+    "destination": "Goa",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 8000,
+    "travelers": 2,
+    "booking_type": "hotel",
+    "from_city": null
+  },
+  {
+    "timestamp": "2025-08-28T15:52:10.958405",
+    "candidate_name": "John",
+    "destination": "Goa",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 8000,
+    "travelers": 2,
+    "booking_type": "train",
+    "from_city": "Mumbai"
+  },
+  {
+    "timestamp": "2025-08-28T15:52:13.168946",
+    "candidate_name": "John",
+    "destination": "Goa",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 8000,
+    "travelers": 2,
+    "booking_type": "train",
+    "from_city": "Mumbai"
+  },
+  {
+    "timestamp": "2025-08-28T15:52:29.017221",
+    "candidate_name": "John",
+    "destination": "Goa",
+    "start_date": "2025-08-29",
+    "end_date": "2025-08-31",
+    "budget": 8000,
+    "travelers": 2,
+    "booking_type": "flight",
+    "from_city": "Mumbai"
+  }
+]
