@@ -218,5 +218,49 @@
     "travelers": 2,
     "booking_type": "flight",
     "from_city": "Mumbai"
+  },
+  {
+    "timestamp": "2025-08-28T21:36:40.417377",
+    "candidate_name": "Jonny",
+    "destination": "Bangalore",
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 3,
+    "booking_type": "hotel",
+    "from_city": null
+  },
+  {
+    "timestamp": "2025-08-28T21:36:58.268485",
+    "candidate_name": "Jonny",
+    "destination": "Bangalore",
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 3,
+    "booking_type": "train",
+    "from_city": "Mumbai"
+  },
+  {
+    "timestamp": "2025-08-28T21:37:08.698425",
+    "candidate_name": "Jonny",
+    "destination": "Bangalore",
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 3,
+    "booking_type": "train",
+    "from_city": "Delhi"
+  },
+  {
+    "timestamp": "2025-08-28T21:37:20.038688",
+    "candidate_name": "Jonny",
+    "destination": "Bangalore",
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 3,
+    "booking_type": "flight",
+    "from_city": "Delhi"
   }
 ]
