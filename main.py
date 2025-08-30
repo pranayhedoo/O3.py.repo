@@ -605,6 +605,8 @@ async def get_all_bookings():
     except Exception as e:
         raise HTTPException(status_code=500, detail=str(e))
 
+
+
 # --- Get Specific Booking ---
 @app.get("/bookings/{booking_id}", tags=["Booking Management"])
 async def get_booking(booking_id: str):

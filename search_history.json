@@ -262,5 +262,104 @@
     "travelers": 3,
     "booking_type": "flight",
     "from_city": "Delhi"
+  },
+  {
+    "timestamp": "2025-08-29T13:00:30.216132",
+    "candidate_name": "David",
+    "destination": "Pune",
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 2,
+    "booking_type": "hotel",
+    "from_city": null
+  },
+  {
+    "timestamp": "2025-08-29T13:00:45.930624",
+    "candidate_name": "David",
+    "destination": "Indore",
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 2,
+    "booking_type": "hotel",
+    "from_city": null
+  },
+  {
+    "timestamp": "2025-08-29T13:01:02.271287",
+    "candidate_name": "David",
+    "destination": "Jaipur",
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 2,
+    "booking_type": "hotel",
+    "from_city": null
+  },
+  {
+    "timestamp": "2025-08-29T18:36:55.132954",
+    "candidate_name": "David",
+    "destination": "Jaipur",
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 3,
+    "booking_type": "hotel",
+    "from_city": null
+  },
+  {
+    "timestamp": "2025-08-29T21:35:13.989077",
+    "candidate_name": "Jonny",
+    "destination": "Bangalore",
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-31",
+    "budget": 5000,
+    "travelers": 2,
+    "booking_type": "hotel",
+    "from_city": null
+  },
+  {
+    "timestamp": "2025-08-29T21:35:25.579333",
+    "candidate_name": "Jonny",
+    "destination": "Bangalore",
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-31",
+    "budget": 8000,
+    "travelers": 2,
+    "booking_type": "hotel",
+    "from_city": null
+  },
+  {
+    "timestamp": "2025-08-29T21:35:29.439708",
+    "candidate_name": "Jonny",
+    "destination": "Bangalore",
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-31",
+    "budget": 8000,
+    "travelers": 2,
+    "booking_type": "hotel",
+    "from_city": null
+  },
+  {
+    "timestamp": "2025-08-29T21:35:39.097706",
+    "candidate_name": "Jonny",
+    "destination": "Bangalore",
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-31",
+    "budget": 3000,
+    "travelers": 2,
+    "booking_type": "hotel",
+    "from_city": null
+  },
+  {
+    "timestamp": "2025-08-29T21:35:55.162399",
+    "candidate_name": "Jonny",
+    "destination": "Goa",
+    "start_date": "2025-08-30",
+    "end_date": "2025-08-31",
+    "budget": 3000,
+    "travelers": 2,
+    "booking_type": "hotel",
+    "from_city": null
   }
 ]
